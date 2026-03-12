@@ -1,0 +1,22 @@
+# Environment Variables
+.env
+
+# Virtual Environment
+venv/
+env/
+
+# Python compiled objects
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets
+data/
+
+# Pre-built index artifacts (regenerate with build_index.py)
+index/
+
+# IDE files
+.vscode/
+.idea/
